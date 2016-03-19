@@ -1,8 +1,14 @@
 ## Install Node.js
 
-    sudo apt-get update
-    sudo apt-get install nodejs
-    sudo apt-get install npm
+Node.js is available from the __[NodeSource](https://nodesource.com/)__
+Debian and Ubuntu binary distributions repository
+(formerly Chris Lea's Launchpad PPA). Support for this repository, along with its scripts,
+can be found on GitHub at
+__[nodesource/distributions](https://github.com/nodesource/distributions)__.
+
+    $ curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+
+    $ sudo apt-get install nodejs
 
 ## Install MongoDB Community Edition
 
